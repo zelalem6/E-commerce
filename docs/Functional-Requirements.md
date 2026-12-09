@@ -163,8 +163,8 @@ UC01 – Register an Account
 | Brief Description                    | Allows customers and vendors to create accounts.                                                                                                                  |
 | Actor(s)                             | Guest User                                                                                                                                                        |
 | Preconditions                        | Guest User does not already have an account.                                                                                                                      |
-| Basic Flow                           | 1. User submits registration information. 2. System validates the information. 3. System creates the account. 4. System confirms registration. |
-| Alternative Flows                    | 2a. Invalid information: system requests correction. 2b. Account already exists: system informs the user.                                                   |
+| Basic Flow                           | 1. User submits registration information.<br /> 2. System validates the information.<br /> 3. System creates the account.<br /> 4. System confirms registration. |
+| Alternative Flows                    | 2a. Invalid information: system requests correction.<br /> 2b. Account already exists: system informs the user.                                                   |
 | Postconditions / Acceptance Criteria | A valid user account is created and stored.                                                                                                                       |
 | Additional Notes                     | Registration information must be protected.                                                                                                                       |
 
