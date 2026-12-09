@@ -1,5 +1,5 @@
-**Functional Requirements  
-**  
+Functional Requirements  
+  
 Functional requirements describe the specific services, operations, and
 functionalities that the Multi-Vendor E-commerce Management System must
 provide to its users. They define how different actors interact with the
@@ -163,8 +163,8 @@ UC01 – Register an Account
 | Brief Description                    | Allows customers and vendors to create accounts.                                                                                                                  |
 | Actor(s)                             | Guest User                                                                                                                                                        |
 | Preconditions                        | Guest User does not already have an account.                                                                                                                      |
-| Basic Flow                           | 1\. User submits registration information. \<br\>2. System validates the information. \<br\>3. System creates the account. \<br\>4. System confirms registration. |
-| Alternative Flows                    | 2a. Invalid information: system requests correction. \<br\>2b. Account already exists: system informs the user.                                                   |
+| Basic Flow                           | 1\. User submits registration information. \2. System validates the information. \3. System creates the account. \4. System confirms registration. |
+| Alternative Flows                    | 2a. Invalid information: system requests correction. \2b. Account already exists: system informs the user.                                                   |
 | Postconditions / Acceptance Criteria | A valid user account is created and stored.                                                                                                                       |
 | Additional Notes                     | Registration information must be protected.                                                                                                                       |
 
@@ -176,8 +176,8 @@ UC02 – Log In to the Marketplace
 | Brief Description                    | Allows registered users to access the marketplace.                                                                                        |
 | Actor(s)                             | Customer, Vendor, Administrator, Delivery Personnel                                                                                       |
 | Preconditions                        | User has an active account.                                                                                                               |
-| Basic Flow                           | 1\. User submits login credentials. \<br\>2. System verifies the credentials. \<br\>3. System grants access according to the user's role. |
-| Alternative Flows                    | 2a. Incorrect credentials: system displays an error. \<br\>2b. Inactive account: system denies access.                                    |
+| Basic Flow                           | 1\. User submits login credentials. \2. System verifies the credentials. \3. System grants access according to the user's role. |
+| Alternative Flows                    | 2a. Incorrect credentials: system displays an error. \ 2b. Inactive account: system denies access.                                    |
 | Postconditions / Acceptance Criteria | User successfully accesses the appropriate account area.                                                                                  |
 | Additional Notes                     | Passwords must be securely stored.                                                                                                        |
 
@@ -189,7 +189,7 @@ UC03 – Log Out
 | Brief Description                    | Allows authenticated users to end their sessions.                                                      |
 | Actor(s)                             | Customer, Vendor, Administrator, Delivery Personnel                                                    |
 | Preconditions                        | User is logged in.                                                                                     |
-| Basic Flow                           | 1\. User requests to log out. \<br\>2. System terminates the session. \<br\>3. System confirms logout. |
+| Basic Flow                           | 1\. User requests to log out. \2. System terminates the session. \3. System confirms logout. |
 | Alternative Flows                    | 2a. Session already expired: system redirects the user to login.                                       |
 | Postconditions / Acceptance Criteria | User's authenticated session is terminated.                                                            |
 | Additional Notes                     | Protected resources must not remain accessible through the terminated session.                         |
@@ -202,7 +202,7 @@ UC04 – View My Profile
 | Brief Description                    | Allows users to view their account information.                                                                                       |
 | Actor(s)                             | Customer, Vendor, Administrator, Delivery Personnel                                                                                   |
 | Preconditions                        | User is logged in.                                                                                                                    |
-| Basic Flow                           | 1\. User requests to view their profile. \<br\>2. System retrieves the profile information. \<br\>3. System displays the information. |
+| Basic Flow                           | 1\. User requests to view their profile. \2. System retrieves the profile information. \3. System displays the information. |
 | Alternative Flows                    | 2a. Profile information unavailable: system displays an appropriate message.                                                          |
 | Postconditions / Acceptance Criteria | User's profile information is displayed.                                                                                              |
 | Additional Notes                     | Users can only access their authorized profile information.                                                                           |
@@ -215,8 +215,8 @@ UC05 – Update My Profile
 | Brief Description                    | Allows users to modify their profile information.                                                                                                                |
 | Actor(s)                             | Customer, Vendor, Administrator, Delivery Personnel                                                                                                              |
 | Preconditions                        | User is logged in.                                                                                                                                               |
-| Basic Flow                           | 1\. User submits updated profile information. \<br\>2. System validates the information. \<br\>3. System saves the changes. \<br\>4. System confirms the update. |
-| Alternative Flows                    | 2a. Invalid information: system requests correction. \<br\>3a. Update fails: system displays an error.                                                           |
+| Basic Flow                           | 1\. User submits updated profile information. \2. System validates the information. \3. System saves the changes. \4. System confirms the update. |
+| Alternative Flows                    | 2a. Invalid information: system requests correction. \3a. Update fails: system displays an error.                                                           |
 | Postconditions / Acceptance Criteria | Valid profile changes are saved.                                                                                                                                 |
 | Additional Notes                     | Users can only update permitted profile fields.                                                                                                                  |
 
@@ -228,8 +228,8 @@ UC06 – Password Recovery
 | Brief Description                    | Allows users who have forgotten their passwords to regain account access.                                                                                                                                             |
 | Actor(s)                             | Customer, Vendor, Administrator, Delivery Personnel                                                                                                                                                                   |
 | Preconditions                        | User has an existing account.                                                                                                                                                                                         |
-| Basic Flow                           | 1\. User requests password recovery. \<br\>2. System verifies the account. \<br\>3. User completes verification. \<br\>4. System allows the user to set a new password. \<br\>5. System confirms the password update. |
-| Alternative Flows                    | 2a. Account not found: system displays an appropriate message. \<br\>3a. Verification fails: system denies the password reset.                                                                                        |
+| Basic Flow                           | 1\. User requests password recovery. \2. System verifies the account. \3. User completes verification. \4. System allows the user to set a new password. \5. System confirms the password update. |
+| Alternative Flows                    | 2a. Account not found: system displays an appropriate message. \3a. Verification fails: system denies the password reset.                                                                                        |
 | Postconditions / Acceptance Criteria | User's password is securely updated after successful verification.                                                                                                                                                    |
 | Additional Notes                     | Password recovery must use secure verification.                                                                                                                                                                       |
 
@@ -241,8 +241,8 @@ UC07 – Assign and Manage User Roles
 | Brief Description                    | Allows administrators to assign or change user roles                                                                                                                                   |
 | Actor(s)                             | Administrator                                                                                                                                                                          |
 | Preconditions                        | Administrator is logged in and the target user account exists.                                                                                                                         |
-| Basic Flow                           | 1\. Administrator selects a user account. \<br\>2. System displays the current role. \<br\>3. Administrator assigns or changes the role. \<br\>4. System validates and saves the role. |
-| Alternative Flows                    | 1a. Account not found: system displays an error. \<br\>3a. Invalid role: system rejects the assignment.                                                                                |
+| Basic Flow                           | 1\. Administrator selects a user account. \2. System displays the current role. \3. Administrator assigns or changes the role. \4. System validates and saves the role. |
+| Alternative Flows                    | 1a. Account not found: system displays an error. \3a. Invalid role: system rejects the assignment.                                                                                |
 | Postconditions / Acceptance Criteria | The user's assigned role is correctly stored.                                                                                                                                          |
 | Additional Notes                     | Only authorized administrators can manage roles.                                                                                                                                       |
 
@@ -254,7 +254,7 @@ UC08 Role-Based Access Control (RBAC)
 | Brief Description                    | Ensures users access system functions according to their assigned roles.                                                                               |
 | Actor(s)                             | Customer, Vendor, Administrator, Delivery Personnel                                                                                                    |
 | Preconditions                        | User is authenticated and has an assigned role.                                                                                                        |
-| Basic Flow                           | 1\. User requests a system function. \<br\>2. System checks the user's role and permissions. \<br\>3. System grants access if permission is available. |
+| Basic Flow                           | 1\. User requests a system function. \2. System checks the user's role and permissions. \3. System grants access if permission is available. |
 | Alternative Flows                    | 3a. Permission denied: system rejects the request and displays an access-denied message.                                                               |
 | Postconditions / Acceptance Criteria | Users can access only functions permitted by their roles.                                                                                              |
 | Additional Notes                     | Access control must apply to protected system operations.                                                                                              |
@@ -267,8 +267,8 @@ UC09 – Activate or Deactivate User Accounts
 | Brief Description                    | Allows administrators to activate or deactivate user accounts.                                                                                                                            |
 | Actor(s)                             | Administrator                                                                                                                                                                             |
 | Preconditions                        | Administrator is logged in and the target account exists.                                                                                                                                 |
-| Basic Flow                           | 1\. Administrator selects a user account. \<br\>2. System displays its current status. \<br\>3. Administrator selects activate or deactivate. \<br\>4. System updates the account status. |
-| Alternative Flows                    | 1a. Account not found: system displays an error. \<br\>4a. Update fails: system informs the administrator.                                                                                |
+| Basic Flow                           | 1\. Administrator selects a user account. 2. System displays its current status. \3. Administrator selects activate or deactivate. \4. System updates the account status. |
+| Alternative Flows                    | 1a. Account not found: system displays an error. \4a. Update fails: system informs the administrator.                                                                                |
 | Postconditions / Acceptance Criteria | Account status is updated and access reflects the new status.                                                                                                                             |
 | Additional Notes                     | Only authorized administrators can change account status.                                                                                                                                 |
 
@@ -280,8 +280,8 @@ UC10 – Submit Vendor Application
 | Brief Description                    | Allows users to apply to become vendors.                                                                                                                                           |
 | Actor(s)                             | Vendor                                                                                                                                                                             |
 | Preconditions                        | User is logged in and has not submitted an application                                                                                                                             |
-| Basic Flow                           | 1\. Vendor submits the required application information.\<br /\>2. System validates the information.\<br /\>3. System saves the application.\<br /\>4. System confirms submission. |
-| Alternative Flows                    | 2a. Incomplete or invalid information: system requests correction.\<br /\>3a. Application already submitted: system informs the vendor.                                            |
+| Basic Flow                           | 1\. Vendor submits the required application information.\2. System validates the information.\3. System saves the application.\4. System confirms submission. |
+| Alternative Flows                    | 2a. Incomplete or invalid information: system requests correction.\3a. Application already submitted: system informs the vendor.                                            |
 | Postconditions / Acceptance Criteria | Vendor application is saved with a pending status.                                                                                                                                 |
 | Additional Notes                     | Application information must be stored securely.                                                                                                                                   |
 
