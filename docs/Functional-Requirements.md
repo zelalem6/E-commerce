@@ -163,8 +163,8 @@ UC01 – Register an Account
 | Brief Description                    | Allows customers and vendors to create accounts.                                                                                                                  |
 | Actor(s)                             | Guest User                                                                                                                                                        |
 | Preconditions                        | Guest User does not already have an account.                                                                                                                      |
-| Basic Flow                           | 1\. User submits registration information. \2. System validates the information. \3. System creates the account. \4. System confirms registration. |
-| Alternative Flows                    | 2a. Invalid information: system requests correction. \2b. Account already exists: system informs the user.                                                   |
+| Basic Flow                           | 1. User submits registration information. 2. System validates the information. 3. System creates the account. 4. System confirms registration. |
+| Alternative Flows                    | 2a. Invalid information: system requests correction. 2b. Account already exists: system informs the user.                                                   |
 | Postconditions / Acceptance Criteria | A valid user account is created and stored.                                                                                                                       |
 | Additional Notes                     | Registration information must be protected.                                                                                                                       |
 
@@ -176,8 +176,8 @@ UC02 – Log In to the Marketplace
 | Brief Description                    | Allows registered users to access the marketplace.                                                                                        |
 | Actor(s)                             | Customer, Vendor, Administrator, Delivery Personnel                                                                                       |
 | Preconditions                        | User has an active account.                                                                                                               |
-| Basic Flow                           | 1\. User submits login credentials. \2. System verifies the credentials. \3. System grants access according to the user's role. |
-| Alternative Flows                    | 2a. Incorrect credentials: system displays an error. \ 2b. Inactive account: system denies access.                                    |
+| Basic Flow                           | 1. User submits login credentials. 2. System verifies the credentials. 3. System grants access according to the user's role. |
+| Alternative Flows                    | 2a. Incorrect credentials: system displays an error.  2b. Inactive account: system denies access.                                    |
 | Postconditions / Acceptance Criteria | User successfully accesses the appropriate account area.                                                                                  |
 | Additional Notes                     | Passwords must be securely stored.                                                                                                        |
 
@@ -189,7 +189,7 @@ UC03 – Log Out
 | Brief Description                    | Allows authenticated users to end their sessions.                                                      |
 | Actor(s)                             | Customer, Vendor, Administrator, Delivery Personnel                                                    |
 | Preconditions                        | User is logged in.                                                                                     |
-| Basic Flow                           | 1\. User requests to log out. \2. System terminates the session. \3. System confirms logout. |
+| Basic Flow                           | 1. User requests to log out. 2. System terminates the session. 3. System confirms logout. |
 | Alternative Flows                    | 2a. Session already expired: system redirects the user to login.                                       |
 | Postconditions / Acceptance Criteria | User's authenticated session is terminated.                                                            |
 | Additional Notes                     | Protected resources must not remain accessible through the terminated session.                         |
@@ -202,7 +202,7 @@ UC04 – View My Profile
 | Brief Description                    | Allows users to view their account information.                                                                                       |
 | Actor(s)                             | Customer, Vendor, Administrator, Delivery Personnel                                                                                   |
 | Preconditions                        | User is logged in.                                                                                                                    |
-| Basic Flow                           | 1\. User requests to view their profile. \2. System retrieves the profile information. \3. System displays the information. |
+| Basic Flow                           | 1. User requests to view their profile. 2. System retrieves the profile information. 3. System displays the information. |
 | Alternative Flows                    | 2a. Profile information unavailable: system displays an appropriate message.                                                          |
 | Postconditions / Acceptance Criteria | User's profile information is displayed.                                                                                              |
 | Additional Notes                     | Users can only access their authorized profile information.                                                                           |
@@ -215,8 +215,8 @@ UC05 – Update My Profile
 | Brief Description                    | Allows users to modify their profile information.                                                                                                                |
 | Actor(s)                             | Customer, Vendor, Administrator, Delivery Personnel                                                                                                              |
 | Preconditions                        | User is logged in.                                                                                                                                               |
-| Basic Flow                           | 1\. User submits updated profile information. \2. System validates the information. \3. System saves the changes. \4. System confirms the update. |
-| Alternative Flows                    | 2a. Invalid information: system requests correction. \3a. Update fails: system displays an error.                                                           |
+| Basic Flow                           | 1. User submits updated profile information. 2. System validates the information. 3. System saves the changes. 4. System confirms the update. |
+| Alternative Flows                    | 2a. Invalid information: system requests correction. 3a. Update fails: system displays an error.                                                           |
 | Postconditions / Acceptance Criteria | Valid profile changes are saved.                                                                                                                                 |
 | Additional Notes                     | Users can only update permitted profile fields.                                                                                                                  |
 
@@ -228,8 +228,8 @@ UC06 – Password Recovery
 | Brief Description                    | Allows users who have forgotten their passwords to regain account access.                                                                                                                                             |
 | Actor(s)                             | Customer, Vendor, Administrator, Delivery Personnel                                                                                                                                                                   |
 | Preconditions                        | User has an existing account.                                                                                                                                                                                         |
-| Basic Flow                           | 1\. User requests password recovery. \2. System verifies the account. \3. User completes verification. \4. System allows the user to set a new password. \5. System confirms the password update. |
-| Alternative Flows                    | 2a. Account not found: system displays an appropriate message. \3a. Verification fails: system denies the password reset.                                                                                        |
+| Basic Flow                           | 1. User requests password recovery. 2. System verifies the account. 3. User completes verification. 4. System allows the user to set a new password. 5. System confirms the password update. |
+| Alternative Flows                    | 2a. Account not found: system displays an appropriate message. 3a. Verification fails: system denies the password reset.                                                                                        |
 | Postconditions / Acceptance Criteria | User's password is securely updated after successful verification.                                                                                                                                                    |
 | Additional Notes                     | Password recovery must use secure verification.                                                                                                                                                                       |
 
@@ -241,8 +241,8 @@ UC07 – Assign and Manage User Roles
 | Brief Description                    | Allows administrators to assign or change user roles                                                                                                                                   |
 | Actor(s)                             | Administrator                                                                                                                                                                          |
 | Preconditions                        | Administrator is logged in and the target user account exists.                                                                                                                         |
-| Basic Flow                           | 1\. Administrator selects a user account. \2. System displays the current role. \3. Administrator assigns or changes the role. \4. System validates and saves the role. |
-| Alternative Flows                    | 1a. Account not found: system displays an error. \3a. Invalid role: system rejects the assignment.                                                                                |
+| Basic Flow                           | 1. Administrator selects a user account. 2. System displays the current role. 3. Administrator assigns or changes the role. 4. System validates and saves the role. |
+| Alternative Flows                    | 1a. Account not found: system displays an error. 3a. Invalid role: system rejects the assignment.                                                                                |
 | Postconditions / Acceptance Criteria | The user's assigned role is correctly stored.                                                                                                                                          |
 | Additional Notes                     | Only authorized administrators can manage roles.                                                                                                                                       |
 
@@ -254,7 +254,7 @@ UC08 Role-Based Access Control (RBAC)
 | Brief Description                    | Ensures users access system functions according to their assigned roles.                                                                               |
 | Actor(s)                             | Customer, Vendor, Administrator, Delivery Personnel                                                                                                    |
 | Preconditions                        | User is authenticated and has an assigned role.                                                                                                        |
-| Basic Flow                           | 1\. User requests a system function. \2. System checks the user's role and permissions. \3. System grants access if permission is available. |
+| Basic Flow                           | 1. User requests a system function. 2. System checks the user's role and permissions. 3. System grants access if permission is available. |
 | Alternative Flows                    | 3a. Permission denied: system rejects the request and displays an access-denied message.                                                               |
 | Postconditions / Acceptance Criteria | Users can access only functions permitted by their roles.                                                                                              |
 | Additional Notes                     | Access control must apply to protected system operations.                                                                                              |
@@ -267,8 +267,8 @@ UC09 – Activate or Deactivate User Accounts
 | Brief Description                    | Allows administrators to activate or deactivate user accounts.                                                                                                                            |
 | Actor(s)                             | Administrator                                                                                                                                                                             |
 | Preconditions                        | Administrator is logged in and the target account exists.                                                                                                                                 |
-| Basic Flow                           | 1\. Administrator selects a user account. 2. System displays its current status. \3. Administrator selects activate or deactivate. \4. System updates the account status. |
-| Alternative Flows                    | 1a. Account not found: system displays an error. \4a. Update fails: system informs the administrator.                                                                                |
+| Basic Flow                           | 1. Administrator selects a user account. 2. System displays its current status. 3. Administrator selects activate or deactivate. 4. System updates the account status. |
+| Alternative Flows                    | 1a. Account not found: system displays an error. 4a. Update fails: system informs the administrator.                                                                                |
 | Postconditions / Acceptance Criteria | Account status is updated and access reflects the new status.                                                                                                                             |
 | Additional Notes                     | Only authorized administrators can change account status.                                                                                                                                 |
 
@@ -280,8 +280,8 @@ UC10 – Submit Vendor Application
 | Brief Description                    | Allows users to apply to become vendors.                                                                                                                                           |
 | Actor(s)                             | Vendor                                                                                                                                                                             |
 | Preconditions                        | User is logged in and has not submitted an application                                                                                                                             |
-| Basic Flow                           | 1\. Vendor submits the required application information.\2. System validates the information.\3. System saves the application.\4. System confirms submission. |
-| Alternative Flows                    | 2a. Incomplete or invalid information: system requests correction.\3a. Application already submitted: system informs the vendor.                                            |
+| Basic Flow                           | 1. Vendor submits the required application information .2. System validates the information.3. System saves the application. 4. System confirms submission. |
+| Alternative Flows                    | 2a. Incomplete or invalid information: system requests correction. 3a. Application already submitted: system informs the vendor.                                            |
 | Postconditions / Acceptance Criteria | Vendor application is saved with a pending status.                                                                                                                                 |
 | Additional Notes                     | Application information must be stored securely.                                                                                                                                   |
 
@@ -293,7 +293,7 @@ UC11 – View Vendor Application Status
 | Brief Description                    | Allows vendors to check the status of their applications.                                                                         |
 | Actor(s)                             | Vendor                                                                                                                            |
 | Preconditions                        | Vendor is logged in and has submitted an application.                                                                             |
-| Basic Flow                           | 1\. Vendor requests application status.\<br /\>2. System retrieves the application.\<br /\>3. System displays its current status. |
+| Basic Flow                           | 1. Vendor requests application status. 2. System retrieves the application. 3. System displays its current status. |
 | Alternative Flows                    | 2a. Application not found: system displays an appropriate message.                                                                |
 | Postconditions / Acceptance Criteria | Vendor can view the current application status.                                                                                   |
 | Additional Notes                     | Status may be pending, approved, or rejected.                                                                                     |
@@ -306,8 +306,8 @@ UC12 – Review and Approve/Reject Vendor Application
 | Brief Description                    | Allows administrators to review vendor applications and make decisions                                                                                                                                                                    |
 | Actor(s)                             | Administrator                                                                                                                                                                                                                             |
 | Preconditions                        | Administrator is logged in and a pending application exists.                                                                                                                                                                              |
-| Basic Flow                           | 1\. Administrator selects a pending application.\<br /\>2. System displays application information.\<br /\>3. Administrator reviews the application.\<br /\>4. Administrator approves or rejects it.\<br /\>5. System saves the decision. |
-| Alternative Flows                    | 1a. Application not found: system displays an error.\<br /\>4a. Application requires further information: administrator leaves it pending.                                                                                                |
+| Basic Flow                           | 1. Administrator selects a pending application. 2.System displays application information. 3. Administrator reviews the application. 4. Administrator approves or rejects it.\<br /\>5. System saves the decision. |
+| Alternative Flows                    | 1a. Application not found: system displays an error. 4a. Application requires further information: administrator leaves it pending.                                                                                                |
 | Postconditions / Acceptance Criteria | Application status is updated according to the administrator's decision.                                                                                                                                                                  |
 | Additional Notes                     | Only authorized administrators can review applications.                                                                                                                                                                                   |
 
@@ -319,8 +319,8 @@ UC13 – Create a Storefront
 | Brief Description                    | Allows approved vendors to create their online stores.                                                                                                              |
 | Actor(s)                             | Approved Vendor                                                                                                                                                     |
 | Preconditions                        | Vendor is logged in and approved.                                                                                                                                   |
-| Basic Flow                           | 1\. Vendor submits storefront information.\<br /\>2. System validates the information.\<br /\>3. System creates the storefront.\<br /\>4. System confirms creation. |
-| Alternative Flows                    | 2a. Invalid or incomplete information: system requests correction.\<br /\>3a. Storefront already exists: system informs the vendor.                                 |
+| Basic Flow                           | 1. Vendor submits storefront information. 2. System validates the information. 3.System creates the storefront. 4. System confirms creation. |
+| Alternative Flows                    | 2a. Invalid or incomplete information: system requests correction. 3a. Storefront already exists: system informs the vendor.                                 |
 | Postconditions / Acceptance Criteria | A storefront is created and associated with the vendor.                                                                                                             |
 | Additional Notes                     | Each vendor can manage their own storefront.                                                                                                                        |
 
@@ -332,8 +332,8 @@ UC14 – Manage Store Profile
 | Brief Description                    | Allows vendors to view and update their storefront information.                                                                                                                                      |
 | Actor(s)                             | Vendor                                                                                                                                                                                               |
 | Preconditions                        | Vendor is logged in and has a storefront.                                                                                                                                                            |
-| Basic Flow                           | 1\. Vendor requests to manage the store profile.\<br /\>2. System displays current store information.\<br /\>3. Vendor submits updated information.\<br /\>4. System validates and saves the changes |
-| Alternative Flows                    | 3a. Invalid information: system requests correction.\<br /\>4a. Update fails: system displays an error.                                                                                              |
+| Basic Flow                           | 1. Vendor requests to manage the store profile. 2. System displays current store information. 3. Vendor submits updated information. 4. System validates and saves the changes |
+| Alternative Flows                    | 3a. Invalid information: system requests correction. 4a. Update fails: system displays an error.                                                                                              |
 | Postconditions / Acceptance Criteria | Valid storefront information is saved.                                                                                                                                                               |
 | Additional Notes                     | Vendors can update only their own store profiles.                                                                                                                                                    |
 
@@ -345,8 +345,8 @@ UC15 – Manage Store Status
 | Brief Description                    | Allows vendors to change the availability status of their storefronts.                                                                                                             |
 | Actor(s)                             | Vendor                                                                                                                                                                             |
 | Preconditions                        | Vendor is logged in and has an active storefront.                                                                                                                                  |
-| Basic Flow                           | 1\. Vendor requests to change store status.\<br /\>2. System displays the current status.\<br /\>3. Vendor selects the new status.\<br /\>4. System updates the storefront status. |
-| Alternative Flows                    | 3a. Invalid status selected: system rejects the change.\<br /\>4a. Update fails: system informs the vendor.                                                                        |
+| Basic Flow                           | 1. Vendor requests to change store status. 2. System displays the current status. 3. Vendor selects the new status. 4. System updates the storefront status. |
+| Alternative Flows                    | 3a. Invalid status selected: system rejects the change. 4a. Update fails: system informs the vendor.                                                                        |
 | Postconditions / Acceptance Criteria | Storefront status is updated successfully.                                                                                                                                         |
 | Additional Notes                     | Store availability must be reflected to customers.                                                                                                                                 |
 
@@ -358,8 +358,8 @@ UC16 – View Vendor Storefront
 | Brief Description                    | Allows customers to view a vendor's storefront and products.                                                                                        |
 | Actor(s)                             | Customer                                                                                                                                            |
 | Preconditions                        | Storefront exists and is available for viewing.                                                                                                     |
-| Basic Flow                           | 1\. Customer selects a vendor storefront.\<br /\>2. System retrieves storefront information and products.\<br /\>3. System displays the storefront. |
-| Alternative Flows                    | 2a. Storefront not found: system displays an appropriate message.\<br /\>2b. Storefront unavailable: system informs the customer.                   |
+| Basic Flow                           | 1. Customer selects a vendor storefront. 2. System retrieves storefront information and products. 3. System displays the storefront. |
+| Alternative Flows                    | 2a. Storefront not found: system displays an appropriate message. 2b. Storefront unavailable: system informs the customer.                   |
 | Postconditions / Acceptance Criteria | Customer can view the available storefront information and products.                                                                                |
 | Additional Notes                     | Customers can view storefronts but cannot modify them.                                                                                              |
 
@@ -371,8 +371,8 @@ UC17 – Add a Product
 | Brief Description                    | Allows vendors to add products to their storefronts.                                                                                                                |
 | Actor(s)                             | Vendor                                                                                                                                                              |
 | Preconditions                        | Vendor is logged in and has an approved, active storefront.                                                                                                         |
-| Basic Flow                           | 1\. Vendor submits product information.\<br /\>2. System validates the information.\<br /\>3. System saves the product.\<br /\>4. System confirms product creation. |
-| Alternative Flows                    | 2a. Invalid or incomplete information: system requests correction.\<br /\>3a. Saving fails: system displays an error.                                               |
+| Basic Flow                           | 1. Vendor submits product information. 2. System validates the information. 3. System saves the product. 4. System confirms product creation. |
+| Alternative Flows                    | 2a. Invalid or incomplete information: system requests correction. 3a. Saving fails: system displays an error.                                               |
 | Postconditions / Acceptance Criteria | Product is saved and associated with the vendor's storefront.                                                                                                       |
 | Additional Notes                     | Product information must include required details such as name, price, and description.                                                                             |
 
@@ -384,8 +384,8 @@ UC18 – Update Product Information
 | Brief Description                    | Allows vendors to modify their product information.                                                                                                                         |
 | Actor(s)                             | Vendor                                                                                                                                                                      |
 | Preconditions                        | Vendor is logged in and the product belongs to their storefront.                                                                                                            |
-| Basic Flow                           | 1\. Vendor selects a product.\<br /\>2. System displays product information.\<br /\>3. Vendor submits updated information.\<br /\>4. System validates and saves the changes |
-| Alternative Flows                    | 1a. Product not found: system displays an error.\<br /\>3a. Invalid information: system requests correction.                                                                |
+| Basic Flow                           | 1. Vendor selects a product. 2. System displays product information. 3. Vendor submits updated information. 4. System validates and saves the changes |
+| Alternative Flows                    | 1a. Product not found: system displays an error. 3a. Invalid information: system requests correction.                                                                |
 | Postconditions / Acceptance Criteria | Valid product changes are saved.                                                                                                                                            |
 | Additional Notes                     | Vendors can update only their own products.                                                                                                                                 |
 
@@ -397,8 +397,8 @@ UC19 – Remove a Product
 | Brief Description                    | Allows vendors to remove products from their storefronts.                                                                                                                           |
 | Actor(s)                             | Vendor                                                                                                                                                                              |
 | Preconditions                        | Vendor is logged in and the product belongs to their storefront.                                                                                                                    |
-| Basic Flow                           | 1\. Vendor selects a product to remove.\<br /\>2. System displays product information.\<br /\>3. Vendor confirms removal.\<br /\>4. System removes the product from the storefront. |
-| Alternative Flows                    | 1a. Product not found: system displays an error.\<br /\>3a. Vendor cancels removal: system keeps the product.                                                                       |
+| Basic Flow                           | 1. Vendor selects a product to remove. 2. System displays product information. 3. Vendor confirms removal. 4. System removes the product from the storefront. |
+| Alternative Flows                    | 1a. Product not found: system displays an error. 3a. Vendor cancels removal: system keeps the product.                                                                       |
 | Postconditions / Acceptance Criteria | Product is no longer available in the storefront.                                                                                                                                   |
 | Additional Notes                     | Removal must not affect historical order records.                                                                                                                                   |
 
@@ -410,7 +410,7 @@ UC20 – View My Products
 | Brief Description                    | Allows vendors to view products listed in their storefronts.                                                                              |
 | Actor(s)                             | Vendor                                                                                                                                    |
 | Preconditions                        | Vendor is logged in and has a storefront.                                                                                                 |
-| Basic Flow                           | 1\. Vendor requests to view their products.\<br /\>2. System retrieves the vendor's products.\<br /\>3. System displays the product list. |
+| Basic Flow                           | 1. Vendor requests to view their products. 2. System retrieves the vendor's products. 3. System displays the product list. |
 | Alternative Flows                    | 2a. No products found: system displays an empty-list message.                                                                             |
 | Postconditions / Acceptance Criteria | Vendor can view their own product list.                                                                                                   |
 | Additional Notes                     | Vendors cannot view or manage another vendor's private product records.                                                                   |
@@ -423,7 +423,7 @@ UC21 – Browse Products
 | Brief Description                    | Allows customers to explore available marketplace products.                                                                          |
 | Actor(s)                             | Customer                                                                                                                             |
 | Preconditions                        | Marketplace is accessible.                                                                                                           |
-| Basic Flow                           | 1\. Customer requests to browse products.\<br /\>2. System retrieves available products.\<br /\>3. System displays the product list. |
+| Basic Flow                           | 1. Customer requests to browse products. 2. System retrieves available products. 3. System displays the product list. |
 | Alternative Flows                    | 2a. No available products: system displays an appropriate message.                                                                   |
 | Postconditions / Acceptance Criteria | Customer can browse available products.                                                                                              |
 | Additional Notes                     | Only products available for customers to view should be displayed.                                                                   |
@@ -436,7 +436,7 @@ UC22 – View Product Details
 | Brief Description                    | Allows customers to view detailed information about a selected product.                                                    |
 | Actor(s)                             | Customer                                                                                                                   |
 | Preconditions                        | Product exists and is available for viewing.                                                                               |
-| Basic Flow                           | 1\. Customer selects a product.\<br /\>2. System retrieves its details.\<br /\>3. System displays the product information. |
+| Basic Flow                           | 1. Customer selects a product. 2. System retrieves its details. 3. System displays the product information. |
 | Alternative Flows                    | 2a. Product not found or unavailable: system displays an appropriate message.                                              |
 | Postconditions / Acceptance Criteria | Customer can view the selected product's details.                                                                          |
 | Additional Notes                     | Details may include name, description, price, images, and vendor information.                                              |
@@ -449,8 +449,8 @@ UC23 – Search Products
 | Brief Description                    | Allows customers to find products using search terms.                                                                        |
 | Actor(s)                             | Customer                                                                                                                     |
 | Preconditions                        | Marketplace is accessible                                                                                                    |
-| Basic Flow                           | 1\. Customer enters a search term.\<br /\>2. System searches available products.\<br /\>3. System displays matching results. |
-| Alternative Flows                    | 2a. No matching products: system displays a no-results message.\<br /\>2b. Empty search term: system requests a search term. |
+| Basic Flow                           | 1. Customer enters a search term. 2. System searches available products. 3. System displays matching results. |
+| Alternative Flows                    | 2a. No matching products: system displays a no-results message. 2b. Empty search term: system requests a search term. |
 | Postconditions / Acceptance Criteria | Matching products are displayed.                                                                                             |
 | Additional Notes                     | Search results should contain relevant available products.                                                                   |
 
@@ -462,8 +462,8 @@ UC24 – Filter and Sort Products
 | Brief Description                    | Allows customers to narrow and organize product search results.                                                                                      |
 | Actor(s)                             | Customer                                                                                                                                             |
 | Preconditions                        | Product list or search results are available.                                                                                                        |
-| Basic Flow                           | 1\. Customer selects filter or sorting options.\<br /\>2. System processes the selected options.\<br /\>3. System displays the updated product list. |
-| Alternative Flows                    | 2a. No products match the selected filters: system displays a no-results message.\<br /\>2b. Invalid option: system requests a valid selection.      |
+| Basic Flow                           | 1. Customer selects filter or sorting options. 2. System processes the selected options. 3. System displays the updated product list. |
+| Alternative Flows                    | 2a. No products match the selected filters: system displays a no-results message. 2b. Invalid option: system requests a valid selection.      |
 | Postconditions / Acceptance Criteria | Products are displayed according to the selected filters and sorting options.                                                                        |
 | Additional Notes                     | Filtering and sorting can be applied to the available product list.                                                                                  |
 
@@ -475,8 +475,8 @@ UC25 – Manage Product Categories
 | Brief Description                    | Allows administrators to create, update, and remove product categories.                                                                                                                                                          |
 | Actor(s)                             | Administrator                                                                                                                                                                                                                    |
 | Preconditions                        | Administrator is logged in.                                                                                                                                                                                                      |
-| Basic Flow                           | 1\. Administrator requests category management.\<br /\>2. System displays existing categories.\<br /\>3. Administrator selects an operation and provides category information.\<br /\>4. System validates and saves the changes. |
-| Alternative Flows                    | 3a. Category not found: system displays an error.\<br /\>4a. Invalid or duplicate category: system rejects the operation.                                                                                                        |
+| Basic Flow                           | 1. Administrator requests category management. 2. System displays existing categories. 3. Administrator selects an operation and provides category information. 4. System validates and saves the changes. |
+| Alternative Flows                    | 3a. Category not found: system displays an error. 4a. Invalid or duplicate category: system rejects the operation.                                                                                                        |
 | Postconditions / Acceptance Criteria | Product categories are correctly managed.                                                                                                                                                                                        |
 | Additional Notes                     | Category changes must preserve product-category consistency.                                                                                                                                                                     |
 
@@ -488,8 +488,8 @@ UC26 – Add Product to Cart
 | Brief Description                    | Allows customers to add products to their shopping carts.                                                                                                                         |
 | Actor(s)                             | Customer                                                                                                                                                                          |
 | Preconditions                        | Customer is logged in and the product is available.                                                                                                                               |
-| Basic Flow                           | 1\. Customer selects a product and quantity.\<br /\>2. System checks product availability.\<br /\>3. System adds the product to the cart.\<br /\>4. System confirms the addition. |
-| Alternative Flows                    | 2a. Product unavailable or insufficient stock: system informs the customer.\<br /\>3a. Product already in cart: system updates its quantity according to the cart rules.          |
+| Basic Flow                           | 1. Customer selects a product and quantity. 2. System checks product availability. 3. System adds the product to the cart. 4. System confirms the addition. |
+| Alternative Flows                    | 2a. Product unavailable or insufficient stock: system informs the customer. 3a. Product already in cart: system updates its quantity according to the cart rules.          |
 | Postconditions / Acceptance Criteria | Selected product is added to the customer's cart.                                                                                                                                 |
 | Additional Notes                     | Cart items must retain their associated vendor information.                                                                                                                       |
 
@@ -501,7 +501,7 @@ UC27 – View Shopping Cart
 | Brief Description                    | Allows customers to view products currently in their carts.                                                                                   |
 | Actor(s)                             | Customer                                                                                                                                      |
 | Preconditions                        | Customer is logged in.                                                                                                                        |
-| Basic Flow                           | 1\. Customer requests to view the cart.\<br /\>2. System retrieves cart items.\<br /\>3. System calculates and displays the cart information. |
+| Basic Flow                           | 1. Customer requests to view the cart. 2. System retrieves cart items. 3. System calculates and displays the cart information. |
 | Alternative Flows                    | 2a. Cart is empty: system displays an empty-cart message.                                                                                     |
 | Postconditions / Acceptance Criteria | Customer can view cart items and their quantities.                                                                                            |
 | Additional Notes                     | Cart information must be associated with the correct customer.                                                                                |
@@ -514,8 +514,8 @@ UC28 – Update Cart Item Quantity
 | Brief Description                    | Allows customers to change the quantity of products in their carts.                                                                                                                   |
 | Actor(s)                             | Customer                                                                                                                                                                              |
 | Preconditions                        | Customer is logged in and the product exists in the cart.                                                                                                                             |
-| Basic Flow                           | 1\. Customer selects a cart item.\<br /\>2. Customer enters a new quantity.\<br /\>3. System validates the quantity and product availability.\<br /\>4. System updates the cart item. |
-| Alternative Flows                    | 2a. Invalid quantity: system requests a valid quantity.\<br /\>3a. Insufficient stock: system informs the customer.                                                                   |
+| Basic Flow                           | 1. Customer selects a cart item. 2. Customer enters a new quantity. 3. System validates the quantity and product availability. 4. System updates the cart item. |
+| Alternative Flows                    | 2a. Invalid quantity: system requests a valid quantity. 3a. Insufficient stock: system informs the customer.                                                                   |
 | Postconditions / Acceptance Criteria | Cart item quantity is updated successfully.                                                                                                                                           |
 | Additional Notes                     | Quantity must be a valid positive value within available stock                                                                                                                        |
 
@@ -527,8 +527,8 @@ UC29 – Remove Product from Cart
 | Brief Description                    | Allows customers to remove products from their carts.                                                                                                                            |
 | Actor(s)                             | Customer                                                                                                                                                                         |
 | Preconditions                        | Customer is logged in and the product exists in the cart                                                                                                                         |
-| Basic Flow                           | 1\. Customer selects a cart item to remove.\<br /\>2. System identifies the selected item.\<br /\>3. Customer confirms removal.\<br /\>4. System removes the item from the cart. |
-| Alternative Flows                    | 2a. Item not found: system displays an error.\<br /\>3a. Customer cancels: system keeps the item.                                                                                |
+| Basic Flow                           | 1. Customer selects a cart item to remove. 2. System identifies the selected item. 3. Customer confirms removal. 4. System removes the item from the cart. |
+| Alternative Flows                    | 2a. Item not found: system displays an error. 3a. Customer cancels: system keeps the item.                                                                                |
 | Postconditions / Acceptance Criteria | Selected product is removed from the cart.                                                                                                                                       |
 | Additional Notes                     | Other cart items must remain unchanged.                                                                                                                                          |
 
@@ -540,8 +540,8 @@ UC30 – Calculate Cart Total
 | Brief Description                    | Calculates the total cost of products in the customer's cart.                                                                                                                                                          |
 | Actor(s)                             | Customer                                                                                                                                                                                                               |
 | Preconditions                        | Customer is logged in and cart items exist.                                                                                                                                                                            |
-| Basic Flow                           | 1\. Customer requests the cart total or updates the cart.\<br /\>2. System retrieves current item prices and quantities.\<br /\>3. System calculates the total amount.\<br /\>4. System displays the calculated total. |
-| Alternative Flows                    | 2a. Product price or availability has changed: system updates the cart information and recalculates.\<br /\>2b. Cart is empty: system displays a zero total.                                                           |
+| Basic Flow                           | 1. Customer requests the cart total or updates the cart. 2. System retrieves current item prices and quantities. 3. System calculates the total amount. 4. System displays the calculated total. |
+| Alternative Flows                    | 2a. Product price or availability has changed: system updates the cart information and recalculates. 2b. Cart is empty: system displays a zero total.                                                           |
 | Postconditions / Acceptance Criteria | Cart total is calculated using the current product prices and quantities.                                                                                                                                              |
 | Additional Notes                     | The total must be recalculated when cart contents or relevant prices change.                                                                                                                                           |
 
@@ -553,8 +553,8 @@ UC31 – Checkout and Provide Order Information
 | Brief Description                    | Allows customers to provide the information required to proceed with an order.                                                                                                                                |
 | Actor(s)                             | Customer                                                                                                                                                                                                      |
 | Preconditions                        | Customer is logged in and the cart contains products.                                                                                                                                                         |
-| Basic Flow                           | 1\. Customer starts checkout.\<br /\>2. System retrieves cart items and checks availability.\<br /\>3. Customer provides required order and delivery information.\<br /\>4. System validates the information. |
-| Alternative Flows                    | 2a. Cart is empty or a product is unavailable: system informs the customer.\<br /\>4a. Invalid or incomplete information: system requests correction.                                                         |
+| Basic Flow                           | 1. Customer starts checkout. 2. System retrieves cart items and checks availability. 3. Customer provides required order and delivery information. 4. System validates the information. |
+| Alternative Flows                    | 2a. Cart is empty or a product is unavailable: system informs the customer. 4a. Invalid or incomplete information: system requests correction.                                                         |
 | Postconditions / Acceptance Criteria | Valid order information is prepared for order review.                                                                                                                                                         |
 | Additional Notes                     | Products from different vendors may be included in one checkout.                                                                                                                                              |
 
@@ -566,8 +566,8 @@ UC32 – Review Order Before Placing
 | Brief Description                    | Allows customers to review order information before confirming the purchase.                                                                                                                                                             |
 | Actor(s)                             | Customer                                                                                                                                                                                                                                 |
 | Preconditions                        | Customer has completed the checkout information.                                                                                                                                                                                         |
-| Basic Flow                           | 1\. Customer requests to review the order.\<br /\>2. System retrieves order and cart information.\<br /\>3. System displays products, quantities, prices, and order information.\<br /\>4. Customer confirms the information is correct. |
-| Alternative Flows                    | 3a. Product availability or price has changed: system updates the information and requests another review.\<br /\>4a. Customer wants to make changes: system returns to checkout                                                         |
+| Basic Flow                           | 1. Customer requests to review the order. 2. System retrieves order and cart information. 3. System displays products, quantities, prices, and order information. 4. Customer confirms the information is correct. |
+| Alternative Flows                    | 3a. Product availability or price has changed: system updates the information and requests another review. 4a. Customer wants to make changes: system returns to checkout                                                         |
 | Postconditions / Acceptance Criteria | Customer has reviewed the order before placing it.                                                                                                                                                                                       |
 | Additional Notes                     | The review must show the correct vendor-specific order information where applicable.                                                                                                                                                     |
 
@@ -579,8 +579,8 @@ UC33 – Add Delivery Address
 | Brief Description                    | Allows customers to provide a delivery address for their orders.                                                                                                                                                                      |
 | Actor(s)                             | Customer                                                                                                                                                                                                                              |
 | Preconditions                        | Customer is logged in and has products in the shopping cart.                                                                                                                                                                          |
-| Basic Flow                           | 1\. Customer starts checkout.\<br /\>2. System displays the delivery address form.\<br /\>3. Customer enters and submits the delivery address.\<br /\>4. System validates and saves the address with the order information.           |
-| Alternative Flows                    | 3a. Invalid or incomplete address: System displays an error message and asks the Customer to correct the address.\<br /\>3b. Address not provided: System asks the Customer to provide a delivery address before continuing checkout. |
+| Basic Flow                           | 1. Customer starts checkout. 2. System displays the delivery address form. 3. Customer enters and submits the delivery address. 4. System validates and saves the address with the order information.           |
+| Alternative Flows                    | 3a. Invalid or incomplete address: System displays an error message and asks the Customer to correct the address. 3b. Address not provided: System asks the Customer to provide a delivery address before continuing checkout. |
 | Postconditions / Acceptance Criteria | Delivery address is saved and associated with the order.                                                                                                                                                                              |
 | Additional Notes                     | A valid delivery address is required to deliver the ordered products.                                                                                                                                                                 |
 
@@ -592,8 +592,8 @@ UC34 – Place an Order
 | Brief Description                    | Allows customers to confirm and submit their purchases                                                                                                                                                                                                                                                  |
 | Actor(s)                             | Customer                                                                                                                                                                                                                                                                                                |
 | Preconditions                        | Customer is logged in and has reviewed valid order information.                                                                                                                                                                                                                                         |
-| Basic Flow                           | 1\. Customer confirms the order.\<br /\>2. System validates the order information and product availability.\<br /\>3. System creates and saves the order.\<br /\>4. System creates separate vendor-specific orders when products come from multiple vendors.\<br /\>5. System confirms order placement. |
-| Alternative Flows                    | 2a. Product unavailable or information invalid: system rejects the order and informs the customer.\<br /\>3a. Order creation fails: system displays an error.                                                                                                                                           |
+| Basic Flow                           | 1. Customer confirms the order. 2. System validates the order information and product availability. 3. System creates and saves the order. 4. System creates separate vendor-specific orders when products come from multiple vendors. 5. System confirms order placement. |
+| Alternative Flows                    | 2a. Product unavailable or information invalid: system rejects the order and informs the customer. 3a. Order creation fails: system displays an error.                                                                                                                                           |
 | Postconditions / Acceptance Criteria | Order is successfully recorded and associated with the customer and relevant vendors.                                                                                                                                                                                                                   |
 | Additional Notes                     | Payment processing is handled under Epic 6: Payment Management.                                                                                                                                                                                                                                         |
 
@@ -605,7 +605,7 @@ UC35 – View Order Confirmation
 | Brief Description                    | Allows customers to view confirmation information after placing an order                                                                                    |
 | Actor(s)                             | Customer                                                                                                                                                    |
 | Preconditions                        | Customer has successfully placed an order.                                                                                                                  |
-| Basic Flow                           | 1\. Customer requests order confirmation.\<br /\>2. System retrieves the order information.\<br /\>3. System displays the confirmation and order reference. |
+| Basic Flow                           | 1. Customer requests order confirmation. 2. System retrieves the order information.\ 3. System displays the confirmation and order reference. |
 | Alternative Flows                    | 2a. Order not found: system displays an appropriate message.                                                                                                |
 | Postconditions / Acceptance Criteria | Customer can view the confirmation of the placed order.                                                                                                     |
 | Additional Notes                     | Confirmation must identify the relevant order or vendor-specific orders.                                                                                    |
@@ -618,7 +618,7 @@ UC36 – View My Orders
 | Brief Description                    | Allows customers to view their order history.                                                                                                         |
 | Actor(s)                             | Customer                                                                                                                                              |
 | Preconditions                        | Customer is logged in                                                                                                                                 |
-| Basic Flow                           | 1\. Customer requests to view their orders.\<br /\>2. System retrieves orders associated with the customer.\<br /\>3. System displays the order list. |
+| Basic Flow                           | 1. Customer requests to view their orders. 2. System retrieves orders associated with the customer. 3. System displays the order list. |
 | Alternative Flows                    | 2a. No orders found: system displays an empty-list message.                                                                                           |
 | Postconditions / Acceptance Criteria | Customer can view their own order history.                                                                                                            |
 | Additional Notes                     | Customers must not access another customer's orders.                                                                                                  |
@@ -631,8 +631,8 @@ UC37 – View Order Details
 | Brief Description                    | Allows customers to view detailed information about a selected order.                                                     |
 | Actor(s)                             | Customer                                                                                                                  |
 | Preconditions                        | Customer is logged in and the selected order belongs to them.                                                             |
-| Basic Flow                           | 1\. Customer selects an order.\<br /\>2. System retrieves order details.\<br /\>3. System displays the order information. |
-| Alternative Flows                    | 1a. Order not found: system displays an error.\<br /\>2a. Order belongs to another customer: system denies access.        |
+| Basic Flow                           | 1. Customer selects an order. 2. System retrieves order details. 3. System displays the order information. |
+| Alternative Flows                    | 1a. Order not found: system displays an error. 2a. Order belongs to another customer: system denies access.        |
 | Postconditions / Acceptance Criteria | Customer can view the details of their selected order.                                                                    |
 | Additional Notes                     | Details may include items, quantities, amounts, and order status.                                                         |
 
@@ -644,8 +644,8 @@ UC38 – Cancel an Order
 | Brief Description                    | Allows customers to cancel eligible orders.                                                                                                                                                                                                  |
 | Actor(s)                             | Customer                                                                                                                                                                                                                                     |
 | Preconditions                        | Customer is logged in and the order belongs to them.                                                                                                                                                                                         |
-| Basic Flow                           | 1\. Customer selects an order to cancel.\<br /\>2. System checks the order status and cancellation eligibility.\<br /\>3. Customer confirms cancellation.\<br /\>4. System updates the order status.\<br /\>5. System confirms cancellation. |
-| Alternative Flows                    | 2a. Order is not eligible for cancellation: system informs the customer.\<br /\>3a. Customer cancels the request: system leaves the order unchanged.                                                                                         |
+| Basic Flow                           | 1. Customer selects an order to cancel. 2. System checks the order status and cancellation eligibility. 3. Customer confirms cancellation. 4. System updates the order status. 5. System confirms cancellation. |
+| Alternative Flows                    | 2a. Order is not eligible for cancellation: system informs the customer. 3a. Customer cancels the request: system leaves the order unchanged.                                                                                         |
 | Postconditions / Acceptance Criteria | Eligible order is marked as canceled.                                                                                                                                                                                                        |
 | Additional Notes                     | Any required refund is handled under Epic 6: Payment Management.                                                                                                                                                                             |
 
@@ -657,7 +657,7 @@ UC39 – View Vendor Orders
 | Brief Description                    | Allows vendors to view orders containing their products.                                                                                               |
 | Actor(s)                             | Vendor                                                                                                                                                 |
 | Preconditions                        | Vendor is logged in and has received orders.                                                                                                           |
-| Basic Flow                           | 1\. Vendor requests to view orders.\<br /\>2. System retrieves orders associated with the vendor's products.\<br /\>3. System displays the order list. |
+| Basic Flow                           | 1. Vendor requests to view orders. 2. System retrieves orders associated with the vendor's products. 3. System displays the order list. |
 | Alternative Flows                    | 2a. No orders found: system displays an empty-list message.                                                                                            |
 | Postconditions / Acceptance Criteria | Vendor can view only their relevant or                                                                                                                 |
 | Additional Notes                     | Vendors must not access another vendor's private order information.                                                                                    |
@@ -670,8 +670,8 @@ UC40 – Update Order Status
 | Brief Description                    | Allows vendors to update the status of orders containing their products.                                                                                                         |
 | Actor(s)                             | Vendor                                                                                                                                                                           |
 | Preconditions                        | Vendor is logged in and the order is associated with their products                                                                                                              |
-| Basic Flow                           | 1\. Vendor selects an order.\<br /\>2. System displays its current status.\<br /\>3. Vendor selects a valid new status.\<br /\>4. System validates and updates the order status. |
-| Alternative Flows                    | 1a. Order not found or not associated with vendor: system denies access.\<br /\>3a. Invalid status transition: system rejects the update.                                        |
+| Basic Flow                           | 1. Vendor selects an order. 2. System displays its current status. 3. Vendor selects a valid new status. 4. System validates and updates the order status. |
+| Alternative Flows                    | 1a. Order not found or not associated with vendor: system denies access. 3a. Invalid status transition: system rejects the update.                                        |
 | Postconditions / Acceptance Criteria | Order status is updated successfully.                                                                                                                                            |
 | Additional Notes                     | Delivery progress is managed separately under Epic 7: Delivery Management.                                                                                                       |
 
