@@ -20,7 +20,7 @@ The proposed Multi-Vendor E-commerce Management System has the following actors:
 2.1 Guest User
 
 A guest is an unregistered user who visits the marketplace without logging in or creating an account. 
-
+git
     Roles and Responsibilities:
         •  Browse vendor storefronts.
         •  Browse, search, and filter products.  
