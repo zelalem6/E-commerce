@@ -76,4 +76,16 @@ class AdminOperations extends AdminModule {
         notifyUser(o.customerEmail, "Your order was cancelled.");
     }
 
+
+      static void viewPayments() {
+        System.out.println("\n========== PAYMENTS ==========");
+
+        for (Payment p : payments)
+            System.out.println("Payment #" + p.id +
+                    " | Order #" + p.orderId +
+                    " | " + p.amount + " ETB | " +
+                    p.method + " | " + p.status);
+    }
+
+
 }
