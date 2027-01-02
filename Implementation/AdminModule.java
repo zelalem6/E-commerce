@@ -95,5 +95,36 @@ import java.time.format.DateTimeFormatter;
         }
     }
 
+    static void manageUsers() {
+        System.out.println("\n========== USERS ==========");
+
+        for (User u : users)
+            System.out.println(u.id + " | " + u.name + " | " +
+                    u.email + " | " + u.role + " | " + u.status);
+
+        String email = read("Enter email to change account status (blank to back): ");
+        if (email.isEmpty()) return;
+
+        User u = findUser(email);
+
+        if (u == null || u.role == Role.ADMINISTRATOR) {
+            System.out.println("User not found or cannot be modified.");
+            return;
+        }
+
+        System.out.println("1. Activate");
+        System.out.println("2. Reject");
+        System.out.println("3. Back");
+
+        int choice = number("Choose: ");
+
+        if (choice == 1) u.status = AccountStatus.ACTIVE;
+        else if (choice == 2) u.status = AccountStatus.REJECTED;
+        else return;
+
+        notifyUser(email, "Your account status is now " + u.status + ".");
+        System.out.println("Account status updated.");
+    }
+
 
 }
