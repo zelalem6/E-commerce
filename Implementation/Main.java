@@ -1,4 +1,8 @@
 import java.util.*;
+import java.util.Locale.Category;
+
+import javax.management.Notification;
+
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
@@ -33,5 +37,20 @@ public class Main {
     enum PaymentStatus {
         PAID, PENDING, REFUNDED
     }
+
+     static ArrayList<User> users = new ArrayList<>();
+    static ArrayList<Product> products = new ArrayList<>();
+    static ArrayList<Category> categories = new ArrayList<>();
+    static ArrayList<CartItem> cart = new ArrayList<>();
+    static ArrayList<Order> orders = new ArrayList<>();
+    static ArrayList<Payment> payments = new ArrayList<>();
+    static ArrayList<Delivery> deliveries = new ArrayList<>();
+    static ArrayList<Review> reviews = new ArrayList<>();
+    static ArrayList<Notification> notifications = new ArrayList<>();
+    static ArrayList<Cashout> cashouts = new ArrayList<>();
+    static ArrayList<Address> addresses = new ArrayList<>();
+
+    
+    static User currentUser = null;
 
 }
