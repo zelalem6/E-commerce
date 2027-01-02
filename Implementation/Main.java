@@ -110,4 +110,15 @@ static class User {
         }
     }
 
+    static class CartItem {
+        Product product;
+        int quantity;
+
+        // Initialize a cart item with its product and quantity.
+        CartItem(Product product, int quantity) {
+            this.product = product;
+            this.quantity = quantity;
+        }
+    }
+
 }
