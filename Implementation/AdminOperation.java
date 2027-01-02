@@ -87,5 +87,32 @@ class AdminOperations extends AdminModule {
                     p.method + " | " + p.status);
     }
 
+    static void refunds() {
+        int id = number("Order ID to refund: ");
+        Order o = findOrder(id);
+
+        if (o == null) {
+            System.out.println("Order not found.");
+            return;
+        }
+
+        boolean refunded = false;
+
+        for (Payment p : payments) {
+            if (p.orderId == id && p.status == PaymentStatus.PAID) {
+                p.status = PaymentStatus.REFUNDED;
+                refunded = true;
+            }
+        }
+
+        if (refunded) {
+            notifyUser(o.customerEmail,
+                    "Payment for order #" + id + " has been refunded.");
+            System.out.println("Refund recorded.");
+        } else {
+            System.out.println("No refundable payment found.");
+        }
+    }
+
 
 }
