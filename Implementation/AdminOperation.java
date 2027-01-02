@@ -14,4 +14,40 @@ class AdminOperations extends AdminModule {
                 System.out.println(u.name + " | " + u.email);
     } 
 
+
+    static void manageOrders() {
+        for (Order o : orders)
+            System.out.println("Order #" + o.id +
+                    " | Customer: " + o.customerEmail +
+                    " | Total: " + o.total +
+                    " | Status: " + o.status);
+
+        int id = number("Order ID to manage (0 to back): ");
+        if (id == 0) return;
+
+        Order o = findOrder(id);
+
+        if (o == null) {
+            System.out.println("Order not found.");
+            return;
+        }
+
+        System.out.println("1. Confirm Order");
+        System.out.println("2. Cancel Order");
+        System.out.println("3. Back");
+
+        int choice = number("Choose: ");
+
+        if (choice == 1) {
+            o.status = OrderStatus.CONFIRMED;
+            notifyUser(o.customerEmail, "Your order was confirmed.");
+        } else if (choice == 2) {
+            cancelOrder(o);
+        } else {
+            return;
+        }
+
+        System.out.println("Order updated.");
+    }
+
 }
