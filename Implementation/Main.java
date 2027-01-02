@@ -121,4 +121,24 @@ static class User {
         }
     }
 
+     static class OrderItem {
+        int productId;
+        String productName, vendorEmail;
+        int quantity;
+        BigDecimal price;
+        boolean ready = false;
+
+        OrderItem(Product p, int quantity) {
+            productId = p.id;
+            productName = p.name;
+            vendorEmail = p.vendorEmail;
+            this.quantity = quantity;
+            price = p.price;
+        }
+
+        BigDecimal subtotal() {
+            return price.multiply(BigDecimal.valueOf(quantity));
+        }
+    }
+
 }
