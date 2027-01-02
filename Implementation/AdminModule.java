@@ -51,4 +51,34 @@ import java.time.format.DateTimeFormatter;
         }
     }
 
+    static void adminDeliveryMenu() {
+        while (true) {
+            System.out.println("\n========== DELIVERY MANAGEMENT ==========");
+            System.out.println("1. All Deliveries");
+            System.out.println("2. Pending Deliveries");
+            System.out.println("3. Assign Delivery Personnel");
+            System.out.println("4. Reassign Delivery Personnel");
+            System.out.println("5. Monitor Delivery Progress");
+            System.out.println("6. Failed Deliveries");
+            System.out.println("7. Completed Deliveries");
+            System.out.println("8. Delivery Reports");
+            System.out.println("9. Back");
+
+            int choice = number("Choose: ");
+            switch (choice) {
+                case 1: allDeliveries(); break;
+                case 2: pendingDeliveries(); break;
+                case 3: assignDelivery(); break;
+                case 4: reassignDelivery(); break;
+                case 5: allDeliveries(); break;
+                case 6: failedDeliveries(); break;
+                case 7: completedDeliveries(); break;
+                case 8: deliveryReports(); break;
+                case 9: return;
+                default: System.out.println("Invalid choice.");
+            }
+        }
+    }
+
+
 }
