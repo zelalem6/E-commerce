@@ -90,5 +90,24 @@ static class User {
             this.name = name;
         }
     }
+    static class Product {
+        int id;
+        String name, description, category, vendorEmail;
+        BigDecimal price;
+        int stock;
+        boolean active = true;
+
+       
+        Product(String name, String description, String category,
+                BigDecimal price, int stock, String vendorEmail) {
+            this.id = productId++;
+            this.name = name;
+            this.description = description;
+            this.category = category;
+            this.price = price;
+            this.stock = stock;
+            this.vendorEmail = vendorEmail;
+        }
+    }
 
 }
