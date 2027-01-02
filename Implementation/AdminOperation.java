@@ -157,6 +157,17 @@ class AdminOperations extends AdminModule {
         System.out.println("Cashout processed.");
     }
 
+      static void allReviews() {
+        for (Review r : reviews) {
+            Product p = findProduct(r.productId);
+            System.out.println("Review #" + r.id +
+                    " | Product: " +
+                    (p == null ? "Removed" : p.name) +
+                    " | Rating: " + r.rating +
+                    " | " + r.comment);
+        }
+    }
+
 
 
 }
