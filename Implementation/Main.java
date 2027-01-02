@@ -12,16 +12,13 @@ public class Main {
     static Scanner sc = new Scanner(System.in);
 
     
-
     enum Role {
         CUSTOMER, VENDOR, DELIVERY_PERSONNEL, ADMINISTRATOR
     }
 
-   
     enum AccountStatus {
         ACTIVE, PENDING, REJECTED
     }
-
 
     enum OrderStatus {
         PLACED, CONFIRMED, PROCESSING, READY_FOR_DELIVERY,
@@ -33,7 +30,6 @@ public class Main {
         IN_TRANSIT, OUT_FOR_DELIVERY, DELIVERED, FAILED
     }
 
-   
     enum PaymentStatus {
         PAID, PENDING, REFUNDED
     }
@@ -52,5 +48,16 @@ public class Main {
 
     
     static User currentUser = null;
+
+    static int userId = 1;
+    static int productId = 1;
+    static int orderId = 1;
+    static int paymentId = 1;
+    static int deliveryId = 1;
+    static int reviewId = 1;
+    static int cashoutId = 1;
+    static int addressId = 1;
+    static int vendorApplicationId = 1;
+
 
 }
