@@ -203,5 +203,47 @@ import java.time.format.DateTimeFormatter;
         System.out.println("----------------------------------------");
     }
 
+    static void processVendorApplication(boolean approve) {
+        String action = approve ? "APPROVE" : "REJECT";
+        System.out.println("\n========== " + action + " VENDOR APPLICATION ==========");
+        String id = read("Enter Application ID: ").toUpperCase();
+
+        User vendor = null;
+        for (User u : users) {
+            if (u.role == Role.VENDOR &&
+                    u.applicationId.equalsIgnoreCase(id)) {
+                vendor = u;
+                break;
+            }
+        }
+
+        if (vendor == null) {
+            System.out.println("Vendor application ID not found.");
+            return;
+        }
+
+        printVendorApplication(vendor);
+
+        if (vendor.status != AccountStatus.PENDING) {
+            System.out.println("This application has already been processed.");
+            return;
+        }
+
+        String confirmation = read((approve
+                ? "Approve this application? (Y/N): "
+                : "Reject this application? (Y/N): "));
+
+        if (!confirmation.equalsIgnoreCase("Y")) {
+            System.out.println("Action cancelled.");
+            return;
+        }
+
+        vendor.status = approve ? AccountStatus.ACTIVE : AccountStatus.REJECTED;
+        notifyUser(vendor.email, "Your vendor application " +
+                (approve ? "has been approved." : "has been rejected."));
+        System.out.println(approve
+                ? "Vendor application approved successfully. Vendor can now log in."
+                : "Vendor application rejected successfully.");
+    }
 
 }
