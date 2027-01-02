@@ -50,4 +50,30 @@ class AdminOperations extends AdminModule {
         System.out.println("Order updated.");
     }
 
+    static void cancelOrder(Order o) {
+        if (o.status == OrderStatus.DELIVERED ||
+                o.status == OrderStatus.CANCELLED) {
+            System.out.println("Order cannot be cancelled.");
+            return;
+        }
+
+        for (OrderItem item : o.items) {
+            Product p = findProduct(item.productId);
+            if (p != null) p.stock += item.quantity;
+        }
+
+        o.status = OrderStatus.CANCELLED;
+
+        Delivery d = findDeliveryByOrder(o.id);
+        if (d != null && d.status != DeliveryStatus.DELIVERED)
+            d.status = DeliveryStatus.FAILED;
+
+        for (Payment p : payments) {
+            if (p.orderId == o.id && p.status == PaymentStatus.PAID)
+                p.status = PaymentStatus.REFUNDED;
+        }
+
+        notifyUser(o.customerEmail, "Your order was cancelled.");
+    }
+
 }
