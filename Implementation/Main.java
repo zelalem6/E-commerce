@@ -58,7 +58,7 @@ public class Main {
     static int cashoutId = 1;
     static int addressId = 1;
     static int vendorApplicationId = 1;
-    
+
 static class User {
         int id;
         String name, email, password, phone;
@@ -78,6 +78,16 @@ static class User {
             this.phone = phone;
             this.role = role;
             this.status = status;
+        }
+    }
+
+    static class Category {
+        int id;
+        String name;
+
+        Category(int id, String name) {
+            this.id = id;
+            this.name = name;
         }
     }
 
