@@ -190,5 +190,18 @@ import java.time.format.DateTimeFormatter;
     }
 
 
+    static void printVendorApplication(User u) {
+        System.out.println("\n----------------------------------------");
+        System.out.println("Application ID: " + u.applicationId);
+        System.out.println("Owner Full Name: " + u.name);
+        System.out.println("Business Name: " + u.businessName);
+        System.out.println("Email: " + u.email);
+        System.out.println("Phone: " + u.phone);
+        System.out.println("Business Address: " + u.businessAddress);
+        System.out.println("Business Description: " + u.businessDescription);
+        System.out.println("Status: " + u.status);
+        System.out.println("----------------------------------------");
+    }
+
 
 }
