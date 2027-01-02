@@ -114,5 +114,49 @@ class AdminOperations extends AdminModule {
         }
     }
 
+    static void manageCashouts() {
+        for (Cashout c : cashouts)
+            System.out.println("Cashout #" + c.id +
+                    " | Vendor: " + c.vendorEmail +
+                    " | Amount: " + c.amount +
+                    " | Status: " + c.status);
+
+        int id = number("Cashout ID (0 to back): ");
+        if (id == 0) return;
+
+        Cashout selected = null;
+
+        for (Cashout c : cashouts)
+            if (c.id == id) selected = c;
+
+        if (selected == null || !selected.status.equals("PENDING")) {
+            System.out.println("Pending cashout not found.");
+            return;
+        }
+
+        System.out.println("1. Approve");
+        System.out.println("2. Reject");
+
+        int choice = number("Choose: ");
+
+        if (choice == 1) {
+            selected.status = "APPROVED";
+        } else if (choice == 2) {
+            selected.status = "REJECTED";
+
+            User vendor = findUser(selected.vendorEmail);
+            if (vendor != null)
+                vendor.wallet = vendor.wallet.add(selected.amount);
+        } else {
+            return;
+        }
+
+        notifyUser(selected.vendorEmail,
+                "Your cashout request is " + selected.status + ".");
+
+        System.out.println("Cashout processed.");
+    }
+
+
 
 }
