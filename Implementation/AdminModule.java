@@ -126,5 +126,32 @@ import java.time.format.DateTimeFormatter;
         System.out.println("Account status updated.");
     }
 
+    static void manageRoles() {
+        String email = read("User email: ");
+        User u = findUser(email);
+
+        if (u == null || u.role == Role.ADMINISTRATOR) {
+            System.out.println("User not found or cannot be modified.");
+            return;
+        }
+
+        System.out.println("1. Customer");
+        System.out.println("2. Vendor");
+        System.out.println("3. Delivery Personnel");
+
+        int choice = number("New role: ");
+
+        switch (choice) {
+            case 1: u.role = Role.CUSTOMER; break;
+            case 2: u.role = Role.VENDOR; break;
+            case 3: u.role = Role.DELIVERY_PERSONNEL; break;
+            default:
+                System.out.println("Invalid role.");
+                return;
+        }
+
+        System.out.println("Role updated.");
+    }
+
 
 }
