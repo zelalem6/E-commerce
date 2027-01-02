@@ -154,4 +154,28 @@ import java.time.format.DateTimeFormatter;
     }
 
 
+    static void vendorApplications() {
+        while (true) {
+            System.out.println("\n========== VENDOR APPLICATIONS ==========");
+            System.out.println("1. View All Applications");
+            System.out.println("2. Approve Application");
+            System.out.println("3. Reject Application");
+            System.out.println("4. Back");
+
+            int choice = number("Choose: ");
+            if (choice == 1) {
+                viewVendorApplications();
+            } else if (choice == 2) {
+                processVendorApplication(true);
+            } else if (choice == 3) {
+                processVendorApplication(false);
+            } else if (choice == 4) {
+                return;
+            } else {
+                System.out.println("Invalid choice.");
+            }
+        }
+    }
+
+
 }
