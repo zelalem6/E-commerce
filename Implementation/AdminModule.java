@@ -4,4 +4,51 @@ import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 
     class AdminModule extends DeliveryModule { 
+        static void adminMenu() {
+
+        while (true) {
+            System.out.println("\n========== ADMINISTRATOR MENU ==========");
+            System.out.println("1. Manage Users");
+            System.out.println("2. Manage Roles");
+            System.out.println("3. Vendor Applications");
+            System.out.println("4. Categories");
+            System.out.println("5. Products");
+            System.out.println("6. Marketplace");
+            System.out.println("7. Orders");
+            System.out.println("8. Payments");
+            System.out.println("9. Refunds");
+            System.out.println("10. Vendor Cashouts");
+            System.out.println("11. Reviews");
+            System.out.println("12. Delivery Management");
+            System.out.println("13. Manage Delivery Personnel");
+            System.out.println("14. Reports");
+            System.out.println("15. Notifications");
+            System.out.println("16. Profile");
+            System.out.println("17. Logout");
+
+            int choice = number("Choose: ");
+
+            switch (choice) {
+                case 1: manageUsers(); break;
+                case 2: manageRoles(); break;
+                case 3: vendorApplications(); break;
+                case 4: manageCategories(); break;
+                case 5: manageAllProducts(); break;
+                case 6: AdminOperations.marketplace(); break;
+                case 7: AdminOperations.manageOrders(); break;
+                case 8: AdminOperations.viewPayments(); break;
+                case 9: AdminOperations.refunds(); break;
+                case 10: AdminOperations.manageCashouts(); break;
+                case 11: AdminOperations.allReviews(); break;
+                case 12: adminDeliveryMenu(); break;
+                case 13: personnelManagementMenu(); break;
+                case 14: AdminOperations.adminReports(); break;
+                case 15: AdminOperations.showNotifications(); break;
+                case 16: AdminOperations.profile(); break;
+                case 17: return;
+                default: System.out.println("Invalid choice.");
+            }
+        }
     }
+
+}
