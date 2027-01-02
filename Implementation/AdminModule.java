@@ -177,5 +177,18 @@ import java.time.format.DateTimeFormatter;
         }
     }
 
+    static void viewVendorApplications() {
+        boolean found = false;
+        System.out.println("\n========== VENDOR APPLICATION LIST ==========");
+        for (User u : users) {
+            if (u.role == Role.VENDOR) {
+                printVendorApplication(u);
+                found = true;
+            }
+        }
+        if (!found) System.out.println("No vendor applications found.");
+    }
+
+
 
 }
