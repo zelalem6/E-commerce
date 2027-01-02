@@ -80,5 +80,20 @@ import java.time.format.DateTimeFormatter;
         }
     }
 
+      static void personnelManagementMenu() {
+        while (true) {
+            System.out.println("\n========== DELIVERY PERSONNEL MANAGEMENT ==========");
+            System.out.println("1. View Delivery Personnel");
+            System.out.println("2. Create Delivery Personnel Account");
+            System.out.println("3. Back");
+
+            int choice = number("Choose: ");
+            if (choice == 1) viewPersonnel();
+            else if (choice == 2) createPersonnel();
+            else if (choice == 3) return;
+            else System.out.println("Invalid choice.");
+        }
+    }
+
 
 }
