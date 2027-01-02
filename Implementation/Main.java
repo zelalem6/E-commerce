@@ -58,6 +58,27 @@ public class Main {
     static int cashoutId = 1;
     static int addressId = 1;
     static int vendorApplicationId = 1;
+    
+static class User {
+        int id;
+        String name, email, password, phone;
+        String businessName = "", businessAddress = "", businessDescription = "";
+        String applicationId = "";
+        Role role;
+        AccountStatus status;
+        BigDecimal wallet = BigDecimal.ZERO;
 
+        
+        User(String name, String email, String password,
+             String phone, Role role, AccountStatus status) {
+            this.id = userId++;
+            this.name = name;
+            this.email = email;
+            this.password = password;
+            this.phone = phone;
+            this.role = role;
+            this.status = status;
+        }
+    }
 
 }
