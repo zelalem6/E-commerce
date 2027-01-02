@@ -141,4 +141,23 @@ static class User {
         }
     }
 
+    static class Order {
+        int id;
+        String customerEmail;
+        ArrayList<OrderItem> items = new ArrayList<>();
+        BigDecimal total;
+        OrderStatus status;
+        String address;
+        LocalDateTime date;
+ 
+        Order(String customerEmail, BigDecimal total, String address) {
+            this.id = orderId++;
+            this.customerEmail = customerEmail;
+            this.total = total;
+            this.address = address;
+            this.status = OrderStatus.PLACED;
+            this.date = LocalDateTime.now();
+        }
+    }
+
 }
