@@ -246,4 +246,47 @@ import java.time.format.DateTimeFormatter;
                 : "Vendor application rejected successfully.");
     }
 
+    static void manageCategories() {
+        while (true) {
+            System.out.println("\n========== CATEGORY MANAGEMENT ==========");
+            System.out.println("1. View Categories");
+            System.out.println("2. Add Category");
+            System.out.println("3. Remove Category");
+            System.out.println("4. Back");
+
+            int choice = number("Choose: ");
+
+            if (choice == 1) {
+                viewCategories();
+            } else if (choice == 2) {
+                String name = read("Category name: ");
+                if (name.isEmpty()) continue;
+
+                boolean exists = false;
+                for (Category c : categories)
+                    if (c.name.equalsIgnoreCase(name)) exists = true;
+
+                if (exists) {
+                    System.out.println("Category already exists.");
+                } else {
+                    categories.add(new Category(
+                            categories.size() + 1, name));
+                    System.out.println("Category added.");
+                }
+            } else if (choice == 3) {
+                String name = read("Category name to remove: ");
+                boolean removed = categories.removeIf(
+                        c -> c.name.equalsIgnoreCase(name));
+
+                System.out.println(removed ? "Category removed." :
+                        "Category not found.");
+            } else if (choice == 4) {
+                return;
+            } else {
+                System.out.println("Invalid choice.");
+            }
+        }
+    }
+
+
 }
